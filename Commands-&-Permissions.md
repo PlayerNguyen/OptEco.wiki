@@ -1,5 +1,5 @@
 # Commands
-## User commands
+## Users
 This command will be accepted to all player:
 | Command         | Description                                                | Permission     |
 |-----------------|------------------------------------------------------|----------------|
@@ -9,7 +9,7 @@ This command will be accepted to all player:
 | /points me       | Check current balance of player                      | opteco.me      |
 | /points top      | Watch top player on server                           | opteco.top     |
 
-## Admin commands
+## Admins
 | Command        | Description                    | Permission    |
 |----------------|--------------------------------|---------------|
 | /points take   | Take some points from players  | opteco.take   |
