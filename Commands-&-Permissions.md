@@ -17,5 +17,5 @@ This command will be accepted to all player:
 | /points add    | Add some points for players    | opteco.add    |
 | /points check  | Check points of players        | opteco.check  |
 | /points reload | Reload the OptEco plugin       | opteco.reload |
-| *              | All from user commands          |               |
+| *              | All from [user commands](https://github.com/PlayerNguyen/OptEco/wiki/Commands-&-Permissions#user-commands)          |               |
 
