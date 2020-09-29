@@ -3,6 +3,9 @@
 - Put `OptEco-v.xxx.jar` into your `plugins` folder on your Bukkit/Spigot/Paper server
 - Start your server and enjoy it
 
+# Setup with SQLite
+As a default, the plugins using SQLite to store user accounts and transactions. No more setup, it's working normally.
+
 # Setup with MySQL
 You must start your server with a plugin once time with the OptEco was loaded. You'll see the `config.yml` inside the `plugins\OptEco` folder. Open it, then config as follows:
 - Change the storage type to MYSQL:
