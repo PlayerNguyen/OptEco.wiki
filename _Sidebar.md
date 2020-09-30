@@ -1,4 +1,4 @@
-## Wiki Structures
+# Wiki Structures
 
 - [**Installation & Setup**](https://github.com/PlayerNguyen/OptEco/wiki/Installation-&-Setup)
   - [How to install](https://github.com/PlayerNguyen/OptEco/wiki/Installation-&-Setup)
