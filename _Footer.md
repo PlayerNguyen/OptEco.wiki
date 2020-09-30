@@ -1,1 +1,1 @@
-** OptEco by Player_Nguyen **
+OptEco by Player_Nguyen
