@@ -10,3 +10,7 @@
 - [**Dependency Plugins**](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins)
   - [PlaceholderAPI](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins#placeholderapi)
   - [BossShopPro](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins#bossshoppro)
+
+
+# Links
+- [**JavaDoc**](https://playernguyen.github.io/OptEco/me/playernguyen/opteco/api/OptEcoAPI.html)
