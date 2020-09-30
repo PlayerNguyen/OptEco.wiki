@@ -54,7 +54,7 @@ This command will be accepted to all player:
 - Reload config of OptEco plugins
 
 # Permissions
-Beside bellow permissions, OptEco providing you some group of permissions for easy to manage your members.
+Besides the above permission list, OptEco is providing you some group of permissions for easy to manage your members.
 | Permissions  | Sub-permissions                                                          | Description                |
 |--------------|--------------------------------------------------------------------------|----------------------------|
 | opteco.user  | opteco.top opteco.pay opteco.confirm opteco.cancel opteco.me             | Normal members permissions |
