@@ -14,3 +14,4 @@
 
 # Links
 - [**JavaDoc**](https://playernguyen.github.io/OptEco/me/playernguyen/opteco/api/OptEcoAPI.html)
+- [**Spigot Resource**](https://www.spigotmc.org/resources/76179/)
