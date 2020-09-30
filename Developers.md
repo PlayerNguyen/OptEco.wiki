@@ -81,4 +81,4 @@ public final class OptEcoTestPlugin extends JavaPlugin implements Listener {
 }
 ````
 
-Want to see more about OptEcoAPI class? Read the JavaDoc of OptEco here!
+Want to see more about OptEcoAPI class?[Read the JavaDoc here!](https://playernguyen.github.io/OptEco/me/playernguyen/opteco/api/OptEcoAPI.html)
