@@ -1,6 +1,6 @@
 # Commands
 ## Users
-This command will be accepted to all player:
+This command list will be accepted to all player:
 | Command         | Description                                                | Permission     |
 |-----------------|------------------------------------------------------|----------------|
 | /points pay     | Create a payment to another player to transfer money | opteco.pay     |
@@ -10,6 +10,7 @@ This command will be accepted to all player:
 | /points top      | Watch top player on server                           | opteco.top     |
 
 ## Admins
+This command list will need to be granted permissions to access
 | Command        | Description                    | Permission    |
 |----------------|--------------------------------|---------------|
 | /points take   | Take some points from players  | opteco.take   |
