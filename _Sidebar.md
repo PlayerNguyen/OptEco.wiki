@@ -7,3 +7,6 @@
 - [**Commands & Permissions**](https://github.com/PlayerNguyen/OptEco/wiki/Commands-&-Permissions)
   - [Commands](https://github.com/PlayerNguyen/OptEco/wiki/Commands-&-Permissions#commands)
   - [Permissions](https://github.com/PlayerNguyen/OptEco/wiki/Commands-&-Permissions#permissions)
+- [**Dependency Plugins**](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins)
+  - [PlaceholderAPI](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins#placeholderapi)
+  - [BossShopPro](https://github.com/PlayerNguyen/OptEco/wiki/Dependency-Plugins#bossshoppro)
