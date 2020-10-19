@@ -14,25 +14,25 @@ This command list will need to be granted permissions to access
 | Command        | Description                    | Permission    |
 |----------------|--------------------------------|---------------|
 | /points take   | Take some points from players  | opteco.take   |
-| /points set    | Set points at value to players | opteco.set    |
+| /points set    | Set player point | opteco.set    |
 | /points add    | Add some points for players    | opteco.add    |
 | /points check  | Check points of players        | opteco.check  |
 | /points reload | Reload the OptEco plugin       | opteco.reload |
 | *              | All from [user commands](https://github.com/PlayerNguyen/OptEco/wiki/Commands-&-Permissions#user-commands)          |               |
 ## Command usage
 ### points pay `who`
-- Create the new pending transaction with another player. 
+- Create a new queue-transaction with another player. 
 - **With receivers:**
    - /pay confirm to accept the offer
    - /pay cancel to deny the offer
 ### points confirm
-- Accept the offer from another player. 
+- Accepting the offer from another player. 
 ### points cancel
-- Deny the offer from another player. 
+- Denying the offer from another player. 
 ### points me
 - Check the balance of the player who executes the command.
 ### points top
-- Check who is on top.
+- Check players who are on top.
 
 ***
 
@@ -55,7 +55,7 @@ This command list will need to be granted permissions to access
 - Reload config of OptEco plugins
 
 # Permissions
-Besides the above permission list, OptEco is providing you some group of permissions for easy to manage your members.
+Besides the above permission list, OptEco provides you some group of permissions for easy to manage your members.
 | Permissions  | Sub-permissions                                                          | Description                |
 |--------------|--------------------------------------------------------------------------|----------------------------|
 | opteco.user  | opteco.top opteco.pay opteco.confirm opteco.cancel opteco.me             | Normal members permissions |
