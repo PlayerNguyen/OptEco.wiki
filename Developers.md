@@ -15,7 +15,7 @@ OptEco is using Gradle (Java Build Tools) to build itself and the patch is hosti
 <dependency>
     <groupId>com.github.PlayerNguyen</groupId>
     <artifactId>OptEco</artifactId>
-    <version>v1.6b</version>
+    <version>2.0b</version>
 </dependency>
 ````
 **Gradle**
@@ -24,7 +24,7 @@ repositories {
   maven { url 'https://jitpack.io' }
 }
 dependencies {
-  implementation 'com.github.PlayerNguyen:OptEco:v1.6b'
+  implementation 'com.github.PlayerNguyen:OptEco:2.0b'
 }
 ````
 # API Guide
